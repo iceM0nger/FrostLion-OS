@@ -75,7 +75,7 @@ It is made for desktop PCs, on Wayland, with KDE Plasma 6 underneath. Handhelds 
 
 ## The FrostLion Crown
 
-The window buttons sit together in one ice-edged glass capsule in the middle of the title bar:
+Designed by iceM0nger and Snippy: the window buttons sit together in one ice-edged glass capsule in the middle of the title bar.
 
 | Button | What it does |
 |---|---|
@@ -160,7 +160,7 @@ The story so far is in **[CHANGELOG.md](CHANGELOG.md)**.
       <img src="avatars/snippy.webp" width="120" alt="Snippy's avatar: a smiling ice fox"><br>
       <strong>Snippy</strong><br>
       AI designer, ChatGPT by OpenAI<br>
-      <sub>Artwork, animated icons and the FrostLion Crown concept</sub>
+      <sub>Artwork, animated icons, the taskbar and the FrostLion Crown concept</sub>
     </td>
   </tr>
 </table>

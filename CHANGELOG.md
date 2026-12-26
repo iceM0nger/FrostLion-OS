@@ -30,7 +30,7 @@ FrostLion OS is in pre-alpha and has not been released. These are the highlights
 
 ## December 24, 2026
 
-- Animated taskbar icons, with a mode, a speed and a choice for each app.
+- Animated taskbar icons, with a mode, a speed and a choice for each app. Artwork by Snippy.
 - The bar on the boot screen follows the real start.
 - An eye in the password boxes of the sign-in screen, the lock screen and the installer.
 - Installs get a second, long-term kernel in the boot menu.
@@ -44,9 +44,9 @@ FrostLion OS is in pre-alpha and has not been released. These are the highlights
 
 ## December 22, 2026
 
-- FrostLion's own look from the boot menu to the desktop: wallpapers, emblem, colors, sign-in and lock screens, in dark and light.
+- FrostLion's own look from the boot menu to the desktop: wallpapers, emblem, colors, sign-in and lock screens, in dark and light. The lion and wolf wallpapers are by iceM0nger and Snippy.
 - Help and system tools: a page that lists every system tool, what it is for, and a glass switch for each.
-- FrostLion Task Manager becomes the default on the taskbar.
+- FrostLion Task Manager, by iceM0nger and Snippy, becomes the default on the taskbar.
 - pala checks AUR packages for known malware before building them.
 - NVIDIA's open driver on the live disc.
 
@@ -56,7 +56,7 @@ FrostLion OS is in pre-alpha and has not been released. These are the highlights
 - Restore points before every change, in the boot menu too.
 - OS Administration runs on Arch: updates, app removal, free space and drivers go through pala.
 - Ghostty, zsh, Zen Browser and the default apps are in place.
-- An animated lion boot screen.
+- An animated lion boot screen, by iceM0nger and Snippy.
 
 ## Before that
 
