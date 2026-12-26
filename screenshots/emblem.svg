@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- [FL-BRANDING] FrostLion OS emblem. Original artwork for FrostLion OS, GPL-3.0-or-later. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22355a"/><stop offset="1" stop-color="#0d1526"/>
+    </linearGradient>
+    <linearGradient id="shard0" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcebff"/><stop offset="1" stop-color="#6f97e6"/>
+    </linearGradient>
+    <linearGradient id="shard1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9cfff"/><stop offset="1" stop-color="#4b72c4"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <polygon points="256.0,20.0 460.4,138.0 460.4,374.0 256.0,492.0 51.6,374.0 51.6,138.0" fill="url(#tile)"/>
+  <polygon points="256.0,30.0 451.7,143.0 451.7,369.0 256.0,482.0 60.3,369.0 60.3,143.0" fill="none" stroke="url(#edge)" stroke-width="4"/>
+  <polygon points="238.4,165.7 256.0,60.0 273.6,165.7" fill="url(#shard0)"/><polygon points="270.4,165.1 313.5,98.1 303.4,177.1" fill="url(#shard1)"/><polygon points="300.6,175.5 382.0,105.9 327.5,198.1" fill="url(#shard0)"/><polygon points="325.4,195.6 401.5,172.0 343.0,226.0" fill="url(#shard1)"/><polygon points="341.9,223.0 449.0,222.0 348.0,257.6" fill="url(#shard0)"/><polygon points="348.0,254.4 421.4,285.2 341.9,289.0" fill="url(#shard1)"/><polygon points="343.0,286.0 425.7,354.0 325.4,316.4" fill="url(#shard0)"/><polygon points="327.5,313.9 364.0,384.7 300.6,336.5" fill="url(#shard1)"/><polygon points="303.4,334.9 323.0,440.2 270.4,346.9" fill="url(#shard0)"/><polygon points="273.6,346.3 256.0,424.0 238.4,346.3" fill="url(#shard1)"/><polygon points="241.6,346.9 189.0,440.2 208.6,334.9" fill="url(#shard0)"/><polygon points="211.4,336.5 148.0,384.7 184.5,313.9" fill="url(#shard1)"/><polygon points="186.6,316.4 86.3,354.0 169.0,286.0" fill="url(#shard0)"/><polygon points="170.1,289.0 90.6,285.2 164.0,254.4" fill="url(#shard1)"/><polygon points="164.0,257.6 63.0,222.0 170.1,223.0" fill="url(#shard0)"/><polygon points="169.0,226.0 110.5,172.0 186.6,195.6" fill="url(#shard1)"/><polygon points="184.5,198.1 130.0,105.9 211.4,175.5" fill="url(#shard0)"/><polygon points="208.6,177.1 198.5,98.1 241.6,165.1" fill="url(#shard1)"/>
+  <circle cx="256" cy="250" r="100" fill="#0d1526" opacity=".35"/>
+  <polygon points="256.0,148.0 318.0,190.0 256.0,214.0" fill="#e9f3ff"/><polygon points="256.0,148.0 194.0,190.0 256.0,214.0" fill="#cfe2ff"/><polygon points="194.0,190.0 256.0,214.0 212.0,262.0" fill="#a9c8f5"/><polygon points="318.0,190.0 256.0,214.0 300.0,262.0" fill="#bcd6fb"/><polygon points="212.0,262.0 256.0,214.0 256.0,300.0" fill="#8fb4ff"/><polygon points="300.0,262.0 256.0,214.0 256.0,300.0" fill="#9fc0ff"/><polygon points="212.0,262.0 256.0,300.0 256.0,350.0" fill="#6f97e6"/><polygon points="300.0,262.0 256.0,300.0 256.0,350.0" fill="#7ea5f0"/><polygon points="214.0,214.0 240.0,222.0 218.0,226.0" fill="#0f1a30"/><polygon points="298.0,214.0 272.0,222.0 294.0,226.0" fill="#0f1a30"/><polygon points="244.0,286.0 268.0,286.0 256.0,300.0" fill="#0f1a30"/>
+</svg>
