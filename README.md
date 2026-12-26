@@ -140,6 +140,31 @@ There is no date yet. It comes out when it is ready.
 
 The story so far is in **[CHANGELOG.md](CHANGELOG.md)**.
 
+## Contributors
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/iceM0nger"><img src="https://github.com/iceM0nger.png?size=240" width="120" alt="iceM0nger's avatar"></a><br>
+      <strong><a href="https://github.com/iceM0nger">iceM0nger</a></strong><br>
+      Creator of FrostLion OS<br>
+      <sub>Ideas, design direction, artwork and testing on real hardware</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="avatars/claude.webp" width="120" alt="Claude's avatar: an orange burst of ice crystals"><br>
+      <strong>Claude</strong><br>
+      AI developer, by Anthropic<br>
+      <sub>Code, packages, the ISO and testing in virtual machines</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="avatars/snippy.webp" width="120" alt="Snippy's avatar: a smiling ice fox"><br>
+      <strong>Snippy</strong><br>
+      AI designer, ChatGPT by OpenAI<br>
+      <sub>Artwork, animated icons and the FrostLion Crown concept</sub>
+    </td>
+  </tr>
+</table>
+
 ## Thanks
 
 ### ❄️ A special thank-you to GloriousEggroll
