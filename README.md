@@ -17,6 +17,15 @@ FrostLion OS rebuilds [wildOS](https://github.com/wildorigins/wildos), a Debian 
 
 It is made for desktop PCs, on Wayland, with KDE Plasma 6 underneath. Handhelds are not planned right now, but they are possible later, once FrostLion OS is in beta and feels stable.
 
+### My golden rules for FrostLion
+
+- Beauty must never cost usability.
+- Performance must be measured.
+- Every customization must have an escape route.
+- Beginners should feel comfortable. Experts should feel unrestricted.
+- Every component should feel like part of the same OS.
+- Stability comes before release deadlines.
+
 ## Gallery
 
 ### Clear glass, dark and light
